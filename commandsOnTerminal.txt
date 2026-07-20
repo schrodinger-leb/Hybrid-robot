@@ -1,0 +1,38 @@
+directory
+cd HandTracking
+
+run the bridge on cmd
+python bridge.py
+
+first 
+javac -cp ".;lib/opencv-4120.jar;lib/jSerialComm-2.10.4.jar" HandTracking.java
+
+second
+java -cp ".;lib/opencv-4120.jar;lib/jSerialComm-2.10.4.jar" HandTracking
+
+for hockey bot
+use the Sumobot2 for hockeybot
+
+xebaee
+
+javac -cp ".;lib/jSerialComm-2.10.4.jar" (filename).java
+java -cp ".;lib/jSerialComm-2.10.4.jar" (filename)
+
+
+unplug rxd txd wires before uploading code to Arduino
+
+ultrasonic (blue) - grnd
+Arduino grnd (purple)
+bucky (red) - grnd
+
+hm10 - Arduino
+
+vcc - 5v - white -
+gnd - gnd - brown -
+txd - rx - green - 
+rxd - tx - blue - 
+
+ir
+d3
+d4
+d7
